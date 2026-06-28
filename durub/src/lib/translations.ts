@@ -1,0 +1,180 @@
+export type Language = "en" | "ar";
+
+export const translations: Record<Language, Record<string, string>> = {
+  en: {
+    // Top bar / Navbar
+    "top_ribbon": "AUTUMN / WINTER COLLECTIVE SPECIAL EDITION —",
+    "faqs": "FAQs",
+    "help": "Help",
+    "studio_portal": "DURUB STUDIO",
+    "customer_account": "Customer Account",
+    "search_placeholder": "SEARCH CURRENT CAMPAIGN...",
+    "logo_text": "DURUB",
+    "home": "Home",
+    "shop": "Shop",
+    "bag": "Bag",
+    "account": "Account",
+    "back_to_campaigns": "Back to Campaigns",
+
+    // Home / Hero
+    "explore_campaign": "EXPLORE THE CAMPAIGN",
+    "about_title": "OUR SILENT CREED",
+    "categories_title": "ACTIVE CURATIONS",
+    "newsletter_title": "ATELIER DISPATCHES",
+    "newsletter_desc": "Subscribe to receive tactile notifications, private collection invites, and limited edition fiber reports.",
+    "subscribe": "SUBSCRIBE",
+    "placeholder_email": "ENTER GMAIL OR SECURE ADDRESS...",
+    "subscribed_success": "✓ SECURE ADDRESS INGESTED. WELCOME TO THE ATELIER.",
+
+    // Product Detail View
+    "add_to_basket": "ADD TO BASKET",
+    "depleted": "DEPLETED",
+    "select_size": "Select Size",
+    "select_color": "Select Color",
+    "units_available": "UNITS AVAILABLE",
+    "atelier_chronicles": "Atelier Chronicles",
+    "similar_silhouettes": "SIMILAR SILHOUETTES",
+    "size_warning": "⚠️ PLEASE SELECT A GARMENT SIZE PRIOR TO INGESTION.",
+    "added_to_bag": "✓ SILHOUETTE ADDED TO THE CORRESPONDING BAG.",
+    "dispatch_notice": "✉ DESIGN DETAILS DISPATCHED TO ATELIER (rah.ism.bakr@gmail.com).",
+
+    // Delivery details prompt (take name + gmail + number + address)
+    "delivery_coordinates_title": "1. ATELIER DELIVERY COORDINATES (REQUIRED)",
+    "delivery_coordinates_desc": "Please provide your active shipping profile. These details are required to reserve the silhouette and will be pre-filled at checkout.",
+    "placeholder_name": "FULL NAME (E.G. JOHN STONE)",
+    "placeholder_gmail": "GMAIL / EMAIL (E.G. JOHN@STONE.COM)",
+    "placeholder_phone": "PHONE NUMBER (E.G. +20 100 123 4567)",
+    "placeholder_address": "DETAILED DELIVERY ADDRESS",
+    "placeholder_city": "CITY",
+    "placeholder_zip": "POSTAL ZIP CODE",
+    "secured_coordinates": "✓ COURIER COORDINATES SECURED",
+
+    // Cart View
+    "cart_title": "GARMENT BAG LEDGER",
+    "cart_empty": "YOUR GARMENT BAG IS CURRENTLY EMPTY.",
+    "each": "EACH",
+    "promo_key": "PROMO KEY",
+    "remove": "[REMOVE]",
+    "enter_coupon": "ENTER PROMO KEY...",
+    "equip_promo": "EQUIP PROMO KEY",
+    "order_summary": "ORDER FLY SUMMARY",
+    "bag_subtotal": "Bag Items Subtotal",
+    "coupon_deductions": "Coupon Deductions",
+    "cargo_flight": "Standard Cargo Flight",
+    "free": "FREE",
+    "total": "Total",
+    "checkout_title": "COMPLIMENTARY SECURE CHECKOUT",
+    "card_details": "CREDIT / SECURE CARD INFRASTRUCTURE",
+    "card_num": "DEBIT / CARD NUMBER",
+    "expiry": "EXPIRATION DATE",
+    "cvv": "CVV CODE",
+    "checkout_submit": "SUBMIT SECURE CHECKOUT INFLOW",
+    "checkout_success_title": "✓ TRANSACTION COMPLETED SUCCESSFULLY",
+    "order_key": "ORDER KEY",
+    "tracking_code": "TRACKING CODE",
+    "invoice_sent": "A luxury invoice has been automatically generated and sent to:",
+    "shop_more": "EXPLORE NEW DESIGNS",
+
+    // CMS / Admin
+    "cms_title": "STUDIO PORTAL (CMS)",
+    "retire": "RETIRE?",
+    "yes": "YES",
+    "no": "NO",
+    "edit": "Edit",
+    "delete": "Delete",
+
+    // Themes / Modes
+    "theme_light": "Light",
+    "theme_dark": "Dark",
+    "lang_en": "English",
+    "lang_ar": "العربية"
+  },
+  ar: {
+    // Top bar / Navbar
+    "top_ribbon": "طبعة خاصة من تشكيلة الخريف والشتاء —",
+    "faqs": "الأسئلة الشائعة",
+    "help": "المساعدة",
+    "studio_portal": "استوديو دروب",
+    "customer_account": "حساب العميل",
+    "search_placeholder": "البحث في الحملة الحالية...",
+    "logo_text": "دُروب",
+    "home": "الرئيسية",
+    "shop": "المتجر",
+    "bag": "الحقيبة",
+    "account": "الحساب",
+    "back_to_campaigns": "العودة إلى الحملات",
+
+    // Home / Hero
+    "explore_campaign": "اكتشف الحملة",
+    "about_title": "عقيدتنا الصامتة",
+    "categories_title": "المجموعات الحالية",
+    "newsletter_title": "مراسلات الأتيليه",
+    "newsletter_desc": "اشترك لتلقي إشعارات ملموسة، ودعوات المجموعات الخاصة، وتقارير الألياف المحدودة.",
+    "subscribe": "اشتراك",
+    "placeholder_email": "أدخل بريد جي ميل أو عنوان آمن...",
+    "subscribed_success": "✓ تم تسجيل البريد الإلكتروني. مرحبًا بك في الأتيليه.",
+
+    // Product Detail View
+    "add_to_basket": "أضف إلى السلة",
+    "depleted": "نفدت الكمية",
+    "select_size": "اختر المقاس",
+    "select_color": "اختر اللون",
+    "units_available": "الوحدات المتاحة",
+    "atelier_chronicles": "تأريخ الأتيليه",
+    "similar_silhouettes": "تصاميم مشابهة",
+    "size_warning": "⚠️ يرجى اختيار المقاس قبل الإضافة.",
+    "added_to_bag": "✓ تم إضافة القطعة إلى الحقيبة بنجاح.",
+    "dispatch_notice": "✉ تم إرسال تفاصيل التصميم إلى الأتيليه (rah.ism.bakr@gmail.com).",
+
+    // Delivery details prompt
+    "delivery_coordinates_title": "١. بيانات التسليم للأتيليه (مطلوب)",
+    "delivery_coordinates_desc": "يرجى تقديم ملف الشحن الخاص بك. هذه التفاصيل مطلوبة لحجز القطعة وسيتم ملؤها تلقائياً عند الدفع.",
+    "placeholder_name": "الاسم الكامل (مثال: جون ستون)",
+    "placeholder_gmail": "جي ميل / البريد الإلكتروني (مثال: john@stone.com)",
+    "placeholder_phone": "رقم الهاتف (مثال: ٠١٠٠١٢٣٤٥٦٧)",
+    "placeholder_address": "عنوان التوصيل بالتفصيل",
+    "placeholder_city": "المدينة",
+    "placeholder_zip": "الرمز البريدي",
+    "secured_coordinates": "✓ تم تأمين بيانات التسليم",
+
+    // Cart View
+    "cart_title": "دفتر الحقيبة وتفاصيل القطع",
+    "cart_empty": "حقيبتك فارغة حالياً.",
+    "each": "للقطعة",
+    "promo_key": "رمز الترويج",
+    "remove": "[إزالة]",
+    "enter_coupon": "أدخل رمز الترويج...",
+    "equip_promo": "تفعيل الرمز",
+    "order_summary": "ملخص الطلب والشحن الجوي",
+    "bag_subtotal": "المجموع الفرعي للحقيبة",
+    "coupon_deductions": "خصومات الكوبون",
+    "cargo_flight": "شحن جوي قياسي",
+    "free": "مجاني",
+    "total": "الإجمالي",
+    "checkout_title": "الدفع الآمن المجاني",
+    "card_details": "بنية بطاقة الدفع الآمنة",
+    "card_num": "رقم بطاقة الائتمان/الخصم",
+    "expiry": "تاريخ الانتهاء",
+    "cvv": "رمز الـ CVV",
+    "checkout_submit": "إرسال وتأكيد المعاملة الآمنة",
+    "checkout_success_title": "✓ تم إتمام المعاملة بنجاح",
+    "order_key": "رمز الطلب",
+    "tracking_code": "رقم التتبع للرحلة الجوية",
+    "invoice_sent": "تم إنشاء فاتورة فاخرة وإرسالها تلقائياً إلى:",
+    "shop_more": "اكتشف تصاميم جديدة",
+
+    // CMS / Admin
+    "cms_title": "بوابة الاستوديو (تعديل المحتوى)",
+    "retire": "إلغاء القطعة؟",
+    "yes": "نعم",
+    "no": "لا",
+    "edit": "تعديل",
+    "delete": "حذف",
+
+    // Themes / Modes
+    "theme_light": "فاتح",
+    "theme_dark": "داكن",
+    "lang_en": "English",
+    "lang_ar": "العربية"
+  }
+};
